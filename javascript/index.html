@@ -6,11 +6,12 @@
     <title>Document</title>
 </head>
 <body>
+
     <!-- Dynamic Greeting based on the time of day -->
-    <h3> Example 1: Dynamic Greeting</h3>
+    <h3> Example 3: Find exact time</h3>
     <div id="greetingOutput"></div>
 
-    <button onclick="setButtonText()">Click Me For Time</button>
+    <button onclick="setButtonText()">Click Me For Time</button> 
     <div id="buttonClickText"></div>
 
     <!-- Example 4: Sum of Two Numbers -->
@@ -47,6 +48,19 @@
     <input type="checkbox" id="showPassword" onclick="togglePassword()">
     <label for="showPassword">Show Password</label>
 
+    <h3>Example 7: Change font size and color</h3>
+    <div>
+        <p id="changeText">This is a sample text to demonstrate font size and color changes.</p>
+        <button onclick="changeFont()">Click Me</button>
+    </div>
+
+    <h3>Example 8: Hide/Show HTML elements</h3>
+    <div>
+        <button onclick="toggleText()">Toggle Display!</button>
+        <p id="toggleMessage">This is a moody message!</p>
+    </div>
+
     <script src="script.js"></script>
+    <script src="index.css"></script>
 </body>
 </html>

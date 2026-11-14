@@ -28,18 +28,18 @@ window.onload = function () {
 }
 
 function setButtonText() {
-    document.getElementById("buttonClickText").textContent = "The time right now is " + new Date().toLocaleTimeString();
+    document.getElementById("buttonClickText").textContent = "The time right now is " + new Date().toLocaleTimeString();// This line sets the text content of the element with id "buttonClickText" to display the current time in a localized format.
 }
 
 function findSum() {
     
-    let num1 = document.getElementById("number1").value;
-    let num2 = document.getElementById("number2").value;
+    let num1 = document.getElementById("number1").value;// Get the value of the input field with id "number1"
+    let num2 = document.getElementById("number2").value;// Get the value of the input field with id "number2"
 
     
     let sum = parseFloat(num1) + parseFloat(num2);
   
-        document.getElementById("sumOutput").textContent = sum;
+        document.getElementById("sumOutput").textContent = sum; // Display the sum in the element with id "sumOutput"
     
 }
 
@@ -50,11 +50,22 @@ function getStringLength() {
     document.getElementById("stringLengthOutput").textContent = length; // Display the length in the element with id "stringLengthOutput"
 }
 
-function togglePassword(){
+function togglePassword(){ // This function toggles the visibility of the password input field.
     let passwordInput = document.getElementById("Password");
-    if (passwordInput.type === "password") {
+    if (passwordInput.type === "password") { // If the current type of the input field is "password", change it to "text" to show the password.
         passwordInput.type = "text";
     } else {
-        passwordInput.type = "password";
+        passwordInput.type = "password";// If the current type of the input field is "text", change it back to "password" to hide the password.
     }
+}
+
+function changeFont() {
+    changeText.style.fontFamily = "Arial, sans-serif";// This line changes the font family of the element with id "changeText" to Arial, with a fallback to sans-serif if Arial is not available.
+    changeText.style.color = "blue";// This line changes the text color of the element with id "changeText" to blue.
+    changeText.style.fontSize = "50px";// This line changes the font size of the element with id "changeText" to 50 pixels.
+}
+
+function toggleText() {
+    let text = document.getElementById("toggleMessage");
+    text.hidden = !text.hidden;// This line toggles the hidden property of the text element. If it's currently hidden, it will be shown, and if it's currently shown, it will be hidden.
 }
