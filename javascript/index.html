@@ -1,18 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <body>
 
     <!-- Dynamic Greeting based on the time of day -->
-    <h3> Example 3: Find exact time</h3>
+    <h3> Example 1: Find exact time</h3>
     <div id="greetingOutput"></div>
 
-    <button onclick="setButtonText()">Click Me For Time</button> 
+    <button onclick="setButtonText()">Click Me For Time</button>
     <div id="buttonClickText"></div>
+
+    <!-- Example 2: Button click modifies HTML-->
+    <h3>Example 2: Button click modifies HTML</h3>
+    <button onclick="changeText()">Click Me</button>
+    <div id="textOutput"></div>
+
+    <!-- Example 3: Button click shows current date and time-->
+    <h3>Example 3: Button click shows current date time</h3>
+    <button onclick="showDateTime()">Click me to display Date and Time.</button>
+    <p id="dateTimeOutput"></p>
+
 
     <!-- Example 4: Sum of Two Numbers -->
     <h3>Example 4: Find Sum</h3>
@@ -63,4 +76,5 @@
     <script src="script.js"></script>
     <script src="index.css"></script>
 </body>
+
 </html>

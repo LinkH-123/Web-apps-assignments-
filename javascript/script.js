@@ -31,6 +31,13 @@ function setButtonText() {
     document.getElementById("buttonClickText").textContent = "The time right now is " + new Date().toLocaleTimeString();// This line sets the text content of the element with id "buttonClickText" to display the current time in a localized format.
 }
 
+function changeText() {
+    document.getElementById("textOutput").innerHTML = "Hello World!";
+}
+
+function showDateTime() {
+    document.getElementById("dateTimeOutput").innerHTML = Date();
+}
 function findSum() {
     
     let num1 = document.getElementById("number1").value;// Get the value of the input field with id "number1"
@@ -60,9 +67,10 @@ function togglePassword(){ // This function toggles the visibility of the passwo
 }
 
 function changeFont() {
-    changeText.style.fontFamily = "Arial, sans-serif";// This line changes the font family of the element with id "changeText" to Arial, with a fallback to sans-serif if Arial is not available.
-    changeText.style.color = "blue";// This line changes the text color of the element with id "changeText" to blue.
-    changeText.style.fontSize = "50px";// This line changes the font size of the element with id "changeText" to 50 pixels.
+    let text = document.getElementById("changeText");
+    text.style.fontFamily = "Arial, sans-serif";
+    text.style.color = "blue";
+    text.style.fontSize = "50px";
 }
 
 function toggleText() {
